@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noor Tuk</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header><div class="logo">▶</div><b>Noor Tuk</b><span>🔍</span></header>
+  <main id="feed">
+    <section class="video">
+      <div class="video-bg bg1"></div>
+      <div class="caption"><b>@noor_tuk</b><p>Welcome to Noor Tuk ✨</p><small>#noortuk #foryou #viral</small></div>
+      <div class="actions">
+        <button onclick="like(this)">❤️<small>0</small></button>
+        <button onclick="comment()">💬<small>Comment</small></button>
+        <button onclick="share()">↗️<small>Share</small></button>
+      </div>
+    </section>
+    <section class="video">
+      <div class="video-bg bg2"></div>
+      <div class="caption"><b>@noor_tuk</b><p>Short videos, endless fun 🎬</p><small>#noortuk</small></div>
+      <div class="actions">
+        <button onclick="like(this)">❤️<small>0</small></button>
+        <button onclick="comment()">💬<small>Comment</small></button>
+        <button onclick="share()">↗️<small>Share</small></button>
+      </div>
+    </section>
+  </main>
+  <nav>
+    <button onclick="home()">🏠<span>Home</span></button>
+    <button onclick="discover()">🔎<span>Discover</span></button>
+    <button onclick="upload()">➕<span>Upload</span></button>
+    <button onclick="chat()">💬<span>Chat</span></button>
+    <button onclick="profile()">👤<span>Profile</span></button>
+  </nav>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
